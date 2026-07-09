@@ -48,6 +48,8 @@ The selection order defines the creation sequence of the Structural Framing elem
 - The generated element is created as a **Structural Framing** family instance.
 
 
-## License
+## Demo
 
-Add your preferred license information here.
+Workflow example:
+
+![Bracing - 4 Point Plate Demo](Examples/Ejemplo 01.gif)
