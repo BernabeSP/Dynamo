@@ -52,4 +52,4 @@ The selection order defines the creation sequence of the Structural Framing elem
 
 Workflow example:
 
-![Bracing - 4 Point Plate Demo](Examples/Ejemplo 01.gif)
+![Bracing - 4 Point Plate Demo](Examples/Ejemplo%2001.gif)
